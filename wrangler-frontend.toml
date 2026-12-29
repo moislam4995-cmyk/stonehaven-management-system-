@@ -1,0 +1,7 @@
+name = "stonehaven-management-system"
+compatibility_date = "2026-12-29"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
