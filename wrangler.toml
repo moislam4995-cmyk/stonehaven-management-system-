@@ -10,5 +10,4 @@ migrations_dir = "migrations"
 
 [vars]
 APP_ENV = "production"
-# Set APP_ORIGIN to the deployed website origin in Cloudflare secrets/vars.
-APP_ORIGIN = "https://REPLACE_WITH_YOUR_WEBSITE_DOMAIN"
+APP_ORIGIN = "https://stonehaven-management-system.mo-islam4995.workers.dev"
